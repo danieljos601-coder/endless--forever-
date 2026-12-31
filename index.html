@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff0f5">
+<title>Nehemika × Daniel — Endless Forever</title>
+<style>
+:root{--pink:#e879a9;--deep:#8e3d67;--ink:#4d3040;--paper:#fff8fb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:linear-gradient(145deg,#fff8fb,#ffe5ef 55%,#fff8fb);overflow-x:hidden}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:center;gap:20px;flex-wrap:wrap;padding:13px;background:#fff8f0d9;backdrop-filter:blur(10px);font:12px Arial,sans-serif;letter-spacing:1px}
+nav a{color:var(--deep);text-decoration:none}
+section{padding:72px 20px;max-width:900px;margin:auto;text-align:center}
+.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative}
+.eyebrow{font:12px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--deep)}
+h1{font-size:clamp(42px,9vw,86px);line-height:1.02;margin:18px 0;color:var(--deep);font-weight:normal}
+h2{font-size:clamp(30px,6vw,48px);font-weight:normal;color:var(--deep);margin:0 0 16px}
+.subtitle{font-size:19px;line-height:1.7;max-width:600px}
+.infinity{font-size:72px;color:var(--pink);line-height:1;margin:10px}
+.pill{display:inline-block;border:1px solid #e9a9c2;border-radius:30px;padding:12px 20px;color:var(--deep);font:12px Arial,sans-serif;letter-spacing:1px;margin-top:18px}
+.card{background:#ffffffb8;border:1px solid #f3c6d7;border-radius:24px;padding:30px;box-shadow:0 12px 40px #a94e6b12}
+.date{font-size:clamp(30px,7vw,54px);color:var(--deep);margin:15px 0}
+.letter{font-size:19px;line-height:1.9;max-width:680px;margin:0 auto;text-align:left}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.photo{min-height:210px;border-radius:18px;overflow:hidden;background:linear-gradient(145deg,#f8c6d8,#fff1f6);display:flex;align-items:center;justify-content:center;color:#8e3d67;font:13px Arial,sans-serif}
+.photo img{width:100%;height:100%;min-height:210px;object-fit:cover;display:block}
+.small{font:13px Arial,sans-serif;line-height:1.7;color:#876779}
+footer{padding:35px 20px 55px;text-align:center;color:var(--deep)}
+button{border:0;border-radius:30px;background:var(--deep);color:white;padding:13px 22px;font-size:14px;cursor:pointer;margin:8px}
+.heart{position:fixed;bottom:-30px;color:#e879a9;opacity:.55;pointer-events:none;animation:float 9s linear infinite}
+@keyframes float{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(max-width:650px){.gallery{grid-template-columns:1fr}.photo{min-height:260px}.letter{text-align:center}}
+</style>
+</head>
+<body>
+<nav><a href="#beginning">BEGINNING</a><a href="#memories">MEMORIES</a><a href="#letter">A LETTER</a><a href="#forever">FOREVER</a></nav>
+<main>
+<section class="hero" id="beginning">
+<div class="eyebrow">A little new year surprise</div>
+<h1>Nehemika<br><span style="font-size:.52em">&</span><br>Daniel</h1>
+<div class="infinity">∞</div>
+<p class="subtitle">One beautiful beginning. Many chapters still to write.</p>
+<a class="pill" href="#story">OPEN OUR STORY ↓</a>
+</section>
+<section id="story">
+<div class="card">
+<div class="eyebrow">The day our journey began</div>
+<div class="date">August 04, 2026</div>
+<p class="subtitle">A date that became a special part of our story.</p>
+<div class="infinity">♡</div>
+</div>
+</section>
+<section id="memories">
+<div class="eyebrow">Little moments, lasting memories</div>
+<h2>Our memories</h2>
+<p class="small">Add your own photos by placing image files named memory1.jpg, memory2.jpg and memory3.jpg beside this webpage.</p>
+<div class="gallery">
+<div class="photo"><img src="memory1.jpg" alt="Our first memory" onerror="this.remove();this.parentElement.textContent='Your photo 1 goes here ♡'"></div>
+<div class="photo"><img src="memory2.jpg" alt="A favourite memory" onerror="this.remove();this.parentElement.textContent='Your photo 2 goes here ♡'"></div>
+<div class="photo"><img src="memory3.jpg" alt="Another favourite memory" onerror="this.remove();this.parentElement.textContent='Your photo 3 goes here ♡'"></div>
+</div>
+</section>
+<section id="letter">
+<div class="eyebrow">A note for the new year</div>
+<h2>A little letter</h2>
+<div class="card letter">
+<p>Dear Nehemika,</p>
+<p>As a new year begins, I just want to say how grateful I am that our paths crossed. August 04 became the beginning of a story that means a lot to me.</p>
+<p>We may have easy days and difficult days, but I hope we keep learning to understand each other, speak kindly, and make beautiful memories. I don't need every moment to be perfect. I just hope we keep giving our story care, patience, and honesty.</p>
+<p>May this year bring you happiness, peace, new dreams, and countless reasons to smile. Thank you for being part of my year.</p>
+<p>With care,<br>Daniel ♡</p>
+</div>
+</section>
+<section id="forever">
+<div class="eyebrow">A new chapter begins</div>
+<h2>Endless Forever</h2>
+<div class="infinity">♾️</div>
+<p class="subtitle">From August 04 to every chapter ahead.<br>Here's to a kinder, happier year together.</p>
+<button onclick="document.getElementById('surprise').hidden=false">Tap for one last surprise ♡</button>
+<p id="surprise" class="date" hidden>You're a special part of my story. Happy New Year! ✨</p>
+</section>
+</main>
+<footer><div class="infinity" style="font-size:38px">♡</div>Made with care by Daniel · New Year 2027</footer>
+<script>
+for(let i=0;i<12;i++){let h=document.createElement('div');h.className='heart';h.textContent='♡';h.style.left=(Math.random()*100)+'%';h.style.animationDelay=(Math.random()*9)+'s';h.style.fontSize=(14+Math.random()*20)+'px';document.body.appendChild(h)}
+</script>
+</body></html>
